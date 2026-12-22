@@ -1,0 +1,173 @@
+{
+  "user": "MortisQAQ",
+  "name": "Hamal",
+  "cnName": "娄宿三",
+  "constellationTag": "α Arietis · mag. 2.0",
+  "timezone": "Asia/Hong_Kong",
+  "taglineZh": "一个擅长自扰的庸人，在代码与星空之间。",
+  "taglineEn": "CUHK CS undergrad, frontend developer & anime enthusiast.",
+  "motto": {
+    "text": "每个人，都有自己的轨道。",
+    "en": "Every star keeps its own orbit."
+  },
+  "site": {
+    "url": "https://blog.mmmiku.com/#/Home",
+    "label": "blog.mmmiku.com"
+  },
+  "portrait": {
+    "file": "portrait.jpg",
+    "w": 1600,
+    "h": 686,
+    "alt": "Twilight coastline beneath the Aries constellation in teal starlight",
+    "caption": "α Arietis — a second-magnitude star"
+  },
+  "now": {
+    "zh": "",
+    "en": "",
+    "autoZh": "最近在折腾 {repo} · 保持好奇，持续输出。",
+    "autoEn": "Lately orbiting {repo} · staying curious."
+  },
+  "statsLabel": {
+    "repos": "public repos",
+    "contributions": "commits / yr"
+  },
+  "labels": {
+    "works": {
+      "zh": "一些作品",
+      "en": "selected works"
+    },
+    "year": {
+      "zh": "这一年",
+      "en": "the past year"
+    },
+    "more": "还有",
+    "gallery": {
+      "zh": "星轨切片",
+      "en": "moments in orbit"
+    }
+  },
+  "roles": {
+    "author": {
+      "zh": "独立开发",
+      "en": "author"
+    },
+    "frontend": {
+      "zh": "前端负责",
+      "en": "frontend lead"
+    },
+    "research": {
+      "zh": "研究与形式化",
+      "en": "research & Lean 4"
+    }
+  },
+  "year": {
+    "zh": "过去一年共留下 {contributions} 次提交，公开维护 {repos} 个仓库。",
+    "en": "{contributions} contributions across {repos} public repositories."
+  },
+  "milestone": "{name} 开坑",
+  "footer": {
+    "quote": "纸上得来终觉浅，绝知此事要躬行。",
+    "quoteAuthor": "陆游",
+    "caption": "OPEN SOURCE © {year} · #39C5BB",
+    "seal": "娄"
+  },
+  "works": [
+    {
+      "repo": "MortisQAQ/tripleuni-end-year-review",
+      "role": "frontend",
+      "badge": "H5 · DataViz",
+      "zh": "TripleUni 校园社区 2025 年度总结 H5：把一年的互动写成专属回忆。",
+      "en": "Interactive annual review H5 for TripleUni's 30k+ campus community."
+    },
+    {
+      "repo": "MortisQAQ/dsh-agy-link",
+      "role": "author",
+      "badge": "TypeScript",
+      "zh": "为 DeepSeek Harness 接入 Google Antigravity 模型：流式对话、工具与 OAuth。",
+      "en": "Antigravity CLI models for DSH with streaming, tools & in-GUI OAuth."
+    },
+    {
+      "repo": "MortisQAQ/dsh-personal-workbench",
+      "role": "author",
+      "badge": "JavaScript",
+      "zh": "DSH 个人工作台：日历、任务列表与 AI 澄清 / 拆解 / 执行 / 复盘闭环。",
+      "en": "Personal workbench for DSH Web: calendar, tasks & AI workflow."
+    },
+    {
+      "repo": "MortisQAQ/degradation-radar",
+      "role": "author",
+      "badge": "Telemetry",
+      "zh": "LLM 订阅降智监测：驱动真实 CLI 并观测上游流量变化。",
+      "en": "Detect intelligence degradation in coding CLIs via live upstream traffic."
+    },
+    {
+      "repo": "MortisQAQ/quorum-public-goods-osgt",
+      "role": "research",
+      "badge": "Lean 4",
+      "zh": "多人开源博弈论的联盟稳定性与容错边界：精确界、刚性与 Lean 4 形式化。",
+      "en": "Coalition stability & fault resilience in multiplayer OSGT, formalized in Lean 4."
+    },
+    {
+      "repo": "MortisQAQ/bytehouse-yugong",
+      "title": "ByteHouse · 愚公迁移",
+      "prefix": "volcengine / ",
+      "url": "https://www.volcengine.com/docs/6517/76325?lang=zh",
+      "role": "frontend",
+      "badge": "React · Formily",
+      "zh": "火山引擎一站式数据迁移工具：状态机重构工作流，减千余行重复代码。",
+      "en": "Data migration suite at ByteHouse: state-machine workflows & dynamic schemas."
+    }
+  ],
+  "more": [
+    { "label": "open-math-agents", "url": "https://github.com/MortisQAQ/open-math-agents" },
+    { "label": "kourovka-20-52", "url": "https://github.com/MortisQAQ/kourovka-20-52" },
+    { "label": "stock-ai-compete", "url": "https://github.com/MortisQAQ/stock-ai-compete" },
+    { "label": "csci3130-notes", "url": "https://github.com/MortisQAQ/csci3130-notes" },
+    { "label": "dsh-sidebar-curator", "url": "https://github.com/MortisQAQ/dsh-sidebar-curator" },
+    { "label": "bilibili-cli", "url": "https://github.com/MortisQAQ/bilibili-cli" },
+    { "label": "Bilibili ↗", "url": "https://space.bilibili.com/39374538" },
+    { "label": "Blog ↗", "url": "https://blog.mmmiku.com/#/Home" }
+  ],
+  "photos": {
+    "url": "https://blog.mmmiku.com/#/Home",
+    "caption": "夜色、书桌、折射的棱镜，与安静的海平线。",
+    "more": "more on blog.mmmiku.com",
+    "rows": {
+      "wide": [
+        [0, 1],
+        [2, 3]
+      ],
+      "narrow": [
+        [0],
+        [1, 2],
+        [3]
+      ]
+    },
+    "items": [
+      {
+        "file": "orbit-desk.jpg",
+        "w": 900,
+        "h": 600,
+        "alt": "Late-night developer desk overlooking a misty skyline with teal monitor glow"
+      },
+      {
+        "file": "orbit-starlight.jpg",
+        "w": 400,
+        "h": 600,
+        "alt": "Lone pine silhouette under a crescent moon and mint-teal nebula"
+      },
+      {
+        "file": "orbit-prism.jpg",
+        "w": 800,
+        "h": 500,
+        "alt": "Glass prism casting teal and rose twilight beams across linen curtains"
+      },
+      {
+        "file": "orbit-sea.jpg",
+        "w": 750,
+        "h": 500,
+        "alt": "Solitary teal-and-white lighthouse over a calm pastel twilight sea"
+      }
+    ]
+  }
+}
