@@ -2,10 +2,10 @@
   "user": "MortisQAQ",
   "name": "Hamal",
   "cnName": "娄宿三",
-  "constellationTag": "α Arietis · mag. 2.0",
+  "constellationTag": "α Arietis · 二等星",
   "timezone": "Asia/Hong_Kong",
-  "taglineZh": "一个擅长自扰的庸人，在代码与星空之间。",
-  "taglineEn": "CUHK CS undergrad, frontend developer & anime enthusiast.",
+  "taglineZh": "写代码，也看星空。一个擅长自扰的庸人。",
+  "taglineEn": "CUHK CS · Building with AI agents, frontend craft & formal math.",
   "motto": {
     "text": "每个人，都有自己的轨道。",
     "en": "Every star keeps its own orbit."
@@ -14,160 +14,97 @@
     "url": "https://blog.mmmiku.com/#/Home",
     "label": "blog.mmmiku.com"
   },
-  "portrait": {
-    "file": "portrait.jpg",
-    "w": 1600,
-    "h": 686,
-    "alt": "Twilight coastline beneath the Aries constellation in teal starlight",
-    "caption": "α Arietis — a second-magnitude star"
-  },
   "now": {
     "zh": "",
     "en": "",
-    "autoZh": "最近在折腾 {repo} · 保持好奇，持续输出。",
-    "autoEn": "Lately orbiting {repo} · staying curious."
+    "autoZh": "最近在折腾 {repo}，保持好奇，持续输出。",
+    "autoEn": "Lately committing to {repo}."
   },
-  "statsLabel": {
-    "repos": "public repos",
-    "contributions": "commits / yr"
+  "recentWorksLimit": 6,
+  "excludeRepos": [
+    "MortisQAQ/MortisQAQ",
+    "MortisQAQ/open-math-agents"
+  ],
+  "workOverrides": {
+    "MortisQAQ/csci3130-notes": {
+      "zh": "CUHK CSCI3130 形式语言与自动机交互式复习讲义，纯静态离线可读。",
+      "en": "Interactive offline study notes for CUHK Formal Languages & Automata."
+    },
+    "MortisQAQ/stock-ai-compete": {
+      "zh": "openOutcry — A 股 LLM 交易 Agent 评测与训练场，含交互原型与调研。",
+      "en": "Arena and evaluation workbench for A-share LLM trading agents."
+    },
+    "lefttosolve2/open-math-agents": {
+      "zh": "面向多智能体数学研究的开放问题与 AI 解答协作注册表。",
+      "en": "Collaborative registry of open math problems & Lean 4 AI proofs."
+    },
+    "MortisQAQ/kourovka-20-52": {
+      "zh": "Kourovka Notebook 20.52 的计算机辅助证明，附整数证书与 GAP 审计。",
+      "en": "Computer-assisted proof of Kourovka 20.52 with integer certificate & GAP audit."
+    },
+    "MortisQAQ/degradation-radar": {
+      "zh": "驱动真实编码 CLI 观测上游流量，监测 LLM 订阅的智能退化。",
+      "en": "Detect intelligence degradation in Codex / Claude Code / Antigravity CLIs."
+    },
+    "MortisQAQ/bilibili-cli": {
+      "zh": "B 站命令行读取与视频帧解析工具，面向终端与 AI Agent 工作流。",
+      "en": "CLI toolkit for Bilibili transcripts, frames & agent-friendly media reads."
+    },
+    "MortisQAQ/quorum-public-goods-osgt": {
+      "zh": "多人开源博弈论的联盟稳定性与容错边界，含 Lean 4 形式化与检验器。",
+      "en": "Coalition stability bounds in multiplayer OSGT, formalized in Lean 4."
+    },
+    "MortisQAQ/tripleuni-end-year-review": {
+      "zh": "TripleUni 校园社区年度总结 H5：把一年的互动写成专属回忆。",
+      "en": "Interactive annual review H5 for TripleUni's 30k+ campus community."
+    },
+    "MortisQAQ/dsh-agy-link": {
+      "zh": "为 DeepSeek Harness 接入 Antigravity 模型：流式对话、工具调用与 OAuth。",
+      "en": "Antigravity CLI models for DeepSeek Harness with streaming & OAuth."
+    },
+    "MortisQAQ/dsh-personal-workbench": {
+      "zh": "DSH 个人工作台：日历、待办与 AI 澄清 / 拆解 / 执行 / 复盘闭环。",
+      "en": "Personal workbench for DSH Web: calendar, tasks & AI workflow."
+    }
   },
   "labels": {
+    "usage": {
+      "zh": "算力与模型",
+      "en": "tokens & models"
+    },
     "works": {
-      "zh": "一些作品",
-      "en": "selected works"
+      "zh": "最近在写",
+      "en": "recent commits"
     },
     "year": {
       "zh": "这一年",
       "en": "the past year"
     },
     "more": "还有",
-    "gallery": {
-      "zh": "星轨切片",
-      "en": "moments in orbit"
-    }
+    "merged": "all merged PRs"
   },
   "roles": {
     "author": {
-      "zh": "独立开发",
+      "zh": "独立维护",
       "en": "author"
     },
-    "frontend": {
-      "zh": "前端负责",
-      "en": "frontend lead"
-    },
-    "research": {
-      "zh": "研究与形式化",
-      "en": "research & Lean 4"
+    "contributor": {
+      "zh": "开源贡献",
+      "en": "contributor"
     }
   },
   "year": {
-    "zh": "过去一年共留下 {contributions} 次提交，公开维护 {repos} 个仓库。",
+    "zh": "这一年写下 {contributions} 次提交，点亮 {repos} 个公开仓库。",
     "en": "{contributions} contributions across {repos} public repositories."
   },
   "milestone": "{name} 开坑",
-  "footer": {
-    "quote": "纸上得来终觉浅，绝知此事要躬行。",
-    "quoteAuthor": "陆游",
-    "caption": "OPEN SOURCE © {year} · #39C5BB",
-    "seal": "娄"
-  },
-  "works": [
-    {
-      "repo": "MortisQAQ/tripleuni-end-year-review",
-      "role": "frontend",
-      "badge": "H5 · DataViz",
-      "zh": "TripleUni 校园社区 2025 年度总结 H5：把一年的互动写成专属回忆。",
-      "en": "Interactive annual review H5 for TripleUni's 30k+ campus community."
-    },
-    {
-      "repo": "MortisQAQ/dsh-agy-link",
-      "role": "author",
-      "badge": "TypeScript",
-      "zh": "为 DeepSeek Harness 接入 Google Antigravity 模型：流式对话、工具与 OAuth。",
-      "en": "Antigravity CLI models for DSH with streaming, tools & in-GUI OAuth."
-    },
-    {
-      "repo": "MortisQAQ/dsh-personal-workbench",
-      "role": "author",
-      "badge": "JavaScript",
-      "zh": "DSH 个人工作台：日历、任务列表与 AI 澄清 / 拆解 / 执行 / 复盘闭环。",
-      "en": "Personal workbench for DSH Web: calendar, tasks & AI workflow."
-    },
-    {
-      "repo": "MortisQAQ/degradation-radar",
-      "role": "author",
-      "badge": "Telemetry",
-      "zh": "LLM 订阅降智监测：驱动真实 CLI 并观测上游流量变化。",
-      "en": "Detect intelligence degradation in coding CLIs via live upstream traffic."
-    },
-    {
-      "repo": "MortisQAQ/quorum-public-goods-osgt",
-      "role": "research",
-      "badge": "Lean 4",
-      "zh": "多人开源博弈论的联盟稳定性与容错边界：精确界、刚性与 Lean 4 形式化。",
-      "en": "Coalition stability & fault resilience in multiplayer OSGT, formalized in Lean 4."
-    },
-    {
-      "repo": "MortisQAQ/bytehouse-yugong",
-      "title": "ByteHouse · 愚公迁移",
-      "prefix": "volcengine / ",
-      "url": "https://www.volcengine.com/docs/6517/76325?lang=zh",
-      "role": "frontend",
-      "badge": "React · Formily",
-      "zh": "火山引擎一站式数据迁移工具：状态机重构工作流，减千余行重复代码。",
-      "en": "Data migration suite at ByteHouse: state-machine workflows & dynamic schemas."
-    }
-  ],
-  "more": [
-    { "label": "open-math-agents", "url": "https://github.com/MortisQAQ/open-math-agents" },
-    { "label": "kourovka-20-52", "url": "https://github.com/MortisQAQ/kourovka-20-52" },
-    { "label": "stock-ai-compete", "url": "https://github.com/MortisQAQ/stock-ai-compete" },
-    { "label": "csci3130-notes", "url": "https://github.com/MortisQAQ/csci3130-notes" },
-    { "label": "dsh-sidebar-curator", "url": "https://github.com/MortisQAQ/dsh-sidebar-curator" },
-    { "label": "bilibili-cli", "url": "https://github.com/MortisQAQ/bilibili-cli" },
+  "links": [
     { "label": "Bilibili ↗", "url": "https://space.bilibili.com/39374538" },
     { "label": "Blog ↗", "url": "https://blog.mmmiku.com/#/Home" }
   ],
-  "photos": {
-    "url": "https://blog.mmmiku.com/#/Home",
-    "caption": "夜色、书桌、折射的棱镜，与安静的海平线。",
-    "more": "more on blog.mmmiku.com",
-    "rows": {
-      "wide": [
-        [0, 1],
-        [2, 3]
-      ],
-      "narrow": [
-        [0],
-        [1, 2],
-        [3]
-      ]
-    },
-    "items": [
-      {
-        "file": "orbit-desk.jpg",
-        "w": 900,
-        "h": 600,
-        "alt": "Late-night developer desk overlooking a misty skyline with teal monitor glow"
-      },
-      {
-        "file": "orbit-starlight.jpg",
-        "w": 400,
-        "h": 600,
-        "alt": "Lone pine silhouette under a crescent moon and mint-teal nebula"
-      },
-      {
-        "file": "orbit-prism.jpg",
-        "w": 800,
-        "h": 500,
-        "alt": "Glass prism casting teal and rose twilight beams across linen curtains"
-      },
-      {
-        "file": "orbit-sea.jpg",
-        "w": 750,
-        "h": 500,
-        "alt": "Solitary teal-and-white lighthouse over a calm pastel twilight sea"
-      }
-    ]
+  "footer": {
+    "quote": "纸上得来终觉浅，绝知此事要躬行。",
+    "caption": "OPEN SOURCE © {year} · #39C5BB",
+    "seal": "娄"
   }
 }

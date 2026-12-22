@@ -1,15 +1,17 @@
 {
   "name": "mortisqaq-profile",
   "private": true,
-  "description": "GitHub profile README for @MortisQAQ (娄宿三 · Hamal) — README and SVGs rendered from data/config.json",
+  "description": "GitHub profile README for @MortisQAQ (娄宿三 · Hamal) — dynamic commits, AI token usage & pixel mascot SVGs",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
+    "usage": "node scripts/usage.mjs",
     "fetch": "node scripts/fetch.mjs",
     "render": "node scripts/render.mjs",
     "glyphs": "node scripts/glyphs.mjs",
+    "sync": "node scripts/usage.mjs && node scripts/glyphs.mjs && node scripts/fetch.mjs && node scripts/render.mjs",
     "build": "node scripts/glyphs.mjs && node scripts/fetch.mjs && node scripts/render.mjs",
     "pin": "node scripts/render.mjs --pin"
   },

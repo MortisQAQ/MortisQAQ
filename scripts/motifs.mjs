@@ -1,159 +1,91 @@
 // Custom celestial, pixel-sprite, and coastal-ridge SVG motifs for 娄宿三 (Hamal).
 
-// Accurate simplified Aries constellation (normalized 0..1 box):
-// 0: 41 Ari (c Ari), 1: α Ari (Hamal, brightest), 2: β Ari (Sheratan), 3: γ Ari (Mesarthim)
+// Simplified Aries constellation (normalized 0..1 box):
+// 0: 41 Ari, 1: α Ari (Hamal, brightest), 2: β Ari (Sheratan), 3: γ Ari (Mesarthim)
 export const ARIES = {
   stars: [
-    [0.14, 0.22, 1.5, ''],
-    [0.52, 0.42, 3.8, 'α Hamal'],
-    [0.78, 0.62, 2.3, 'β'],
+    [0.12, 0.22, 1.5, ''],
+    [0.50, 0.42, 3.6, 'α Hamal'],
+    [0.78, 0.62, 2.2, 'β'],
     [0.86, 0.80, 1.6, 'γ'],
   ],
   lines: [[0, 1, 2, 3]],
 };
 
-// Small minimalist pixel chibi with teal twin-tails & headphones standing in profile looking out over the sea.
-// Completely original 26x24 sprite grid designed for 娄宿三's Miku-teal (#39C5BB) aesthetic.
-export const CHIBI_PALETTE = {
-  h: '#39c5bb', // twin-tail teal
-  d: '#1d8a83', // deep teal shadow
-  s: '#f3d7cb', // soft skin
-  c: '#26323f', // dark uniform/headphones
-  r: '#e57a95', // tiny pink headphone LED / hairband
-  w: '#eaf7f6', // collar / highlight
-  g: '#ffd97d', // starlight glint
+// Cute animated 15x15 pixel 4-point Gemini Star spirit floating beside Gemini-chan.
+export const STAR_SPRITE_PALETTE = {
+  o: '#22304a', // crisp dark navy pixel outline
+  c: '#39c5bb', // Miku-teal glow
+  l: '#9cf5ee', // bright mint highlight
+  b: '#6e9bff', // Gemini starlight blue
+  w: '#ffffff', // specular white
+  p: '#f4a3bc', // blush cheek
 };
 
-export const CHIBI_FRAMES = [
+export const STAR_SPRITE_FRAMES = [
+  {
+    dur: 1600,
+    rows: [
+      '.......o.......',
+      '......olo......',
+      '......oco......',
+      '.....olwlo.....',
+      '....olccclo....',
+      '..oolcccccloo..',
+      '.olccocccocblo.',
+      'olwcpcccccpcbbo',
+      '.olccccccccbbo.',
+      '..oolccccbboo..',
+      '....olccblo....',
+      '.....olblo.....',
+      '......obo......',
+      '......obo......',
+      '.......o.......',
+    ],
+  },
+  {
+    dur: 240,
+    rows: [
+      '.......o.......',
+      '......olo......',
+      '......oco......',
+      '.....olwlo.....',
+      '....olccclo....',
+      '..oolcccccloo..',
+      '.olccccccccblo.',
+      'olwcpocccopcbbo',
+      '.olccccccccbbo.',
+      '..oolccccbboo..',
+      '....olccblo....',
+      '.....olblo.....',
+      '......obo......',
+      '......obo......',
+      '.......o.......',
+    ],
+  },
   {
     dur: 900,
     rows: [
-      '..........................',
-      '..........hhhhh...........',
-      '........hhhhhhhhh.........',
-      '.......hhhhhhhhhhh........',
-      '......hhrdhhhhhdhhh.......',
-      '.....hhhhhhssswhhhhh......',
-      '....hhhddhhsssschhhh......',
-      '....hhhd.hssssschhhhh.....',
-      '...hhhd..hssssschhhhhh....',
-      '...hhh...hcssschdhhhhhh...',
-      '..hhh.....wwwww...hhhhh...',
-      '..hh......cwccw....hhhh...',
-      '..........ccccc.....hhh...',
-      '..........ccccc......hh...',
-      '.........dcccccd.....hh...',
-      '.........ddcccdd..........',
-      '..........c...c...........',
-      '..........c...c...........',
-      '..........d...d...........',
-    ],
-  },
-  {
-    dur: 420,
-    rows: [
-      '..........................',
-      '..........hhhhh...........',
-      '........hhhhhhhhh.........',
-      '.......hhhhhhhhhhh........',
-      '......hhrdhhhhhdhhh.......',
-      '.....hhhhhhssswhhhhh......',
-      '....hhhddhhsssschhhh......',
-      '...hhhhd.hssssschhhhh.....',
-      '...hhhd..hssssschhhhhh....',
-      '..hhh....hcssschdhhhhh....',
-      '..hh......wwwww...hhhhh...',
-      '..........cwccw....hhhh...',
-      '..........ccccc.....hhh...',
-      '..........ccccc.....hhh...',
-      '.........dcccccd.....hh...',
-      '.........ddcccdd..........',
-      '..........c...c...........',
-      '..........c...c...........',
-      '..........d...d...........',
-    ],
-  },
-  {
-    dur: 1100,
-    rows: [
-      '..........................',
-      '..........hhhhh...........',
-      '........hhhhhhhhh.........',
-      '.......hhhhhhhhhhh........',
-      '......hhrdhhhhhdhhh.......',
-      '.....hhhhhhssswhhhhh......',
-      '....hhhddhhsssschhhh......',
-      '....hhhd.hssssschhhhh.....',
-      '...hhhd..hssssschhhhhh....',
-      '...hhh...hcssschdhhhhhh...',
-      '..hhh.....wwwww...hhhhh...',
-      '..hh......cwccw....hhhh...',
-      '..........ccccc.....hhh...',
-      '..........ccccc......hh...',
-      '.........dcccccd.....hh...',
-      '.........ddcccdd..........',
-      '..........c...c...........',
-      '..........c...c...........',
-      '..........d...d...........',
-    ],
-  },
-  {
-    dur: 480,
-    rows: [
-      '..........................',
-      '..........hhhhh...........',
-      '........hhhhhhhhh.........',
-      '.......hhhhhhhhhhh........',
-      '......hhrdhhhhhdhhh.......',
-      '.....hhhhhhssswhhhhh......',
-      '....hhhddhhsssschhhh......',
-      '....hhhd.hssssschhhhh.....',
-      '...hhhd..hssssschhhhhh....',
-      '....hh...hcssschdhhhhhh...',
-      '...hh.....wwwww...hhhhh...',
-      '...h......cwccw....hhhh...',
-      '..........ccccc.....hhh...',
-      '..........ccccc......hh...',
-      '.........dcccccd.....hh...',
-      '.........ddcccdd..........',
-      '..........c...c...........',
-      '..........c...c...........',
-      '..........d...d...........',
+      '.......o.......',
+      '......olo......',
+      '......oco......',
+      '.....olwlo.....',
+      '....olccclo....',
+      '..oolcccccloo..',
+      '.olccocccocblo.',
+      'olwcpcccccpcbbo',
+      '.olccccccccbbo.',
+      '..oolccccbboo..',
+      '....olccblo....',
+      '.....olblo.....',
+      '......obo......',
+      '......obo......',
+      '.......o.......',
     ],
   },
 ];
 
-// Tiny pixel star lantern floating beside the silhouette
-export const LANTERN_PALETTE = {
-  t: '#39c5bb',
-  m: '#9ff1ea',
-  g: '#ffe49e',
-  w: '#ffffff',
-};
-export const LANTERN_FRAMES = [
-  {
-    dur: 700,
-    rows: [
-      '..g..',
-      '.tmt.',
-      'gmgwg',
-      '.tmt.',
-      '..t..',
-    ],
-  },
-  {
-    dur: 700,
-    rows: [
-      '..m..',
-      '.tgt.',
-      'mgwgm',
-      '.tgt.',
-      '..m..',
-    ],
-  },
-];
-
-// Subtle astrolabe ornament for section labels (echoes blog.mmmiku.com's star-map diamond).
+// Subtle astrolabe ornament for section headers (echoes blog.mmmiku.com's star-map diamond).
 export function astrolabeBadge(t, cx, cy, r) {
   return (
     `<g transform="translate(${cx} ${cy})">` +
@@ -208,7 +140,6 @@ export function harborRidge(night) {
     : `<circle cx="1090" cy="138" r="34" fill="#ffe8c2" opacity="0.82"/>
        <circle cx="1090" cy="138" r="64" fill="#39c5bb" opacity="0.14"/>`;
 
-  // Distant observatory dome + pine silhouettes on the near ridge (nod to CUHK hillside & Hamal star-gazing)
   const observatory = night
     ? `<g transform="translate(362 150)">
          <rect x="-18" y="8" width="36" height="18" fill="${near}"/>
@@ -223,7 +154,6 @@ export function harborRidge(night) {
          <line x1="6" y1="-5" x2="18" y2="-13" stroke="${near}" stroke-width="1.6" opacity="0.75"/>
        </g>`;
 
-  // Tiny shimmering harbor lights along the shoreline
   const lights = [180, 224, 268, 490, 520, 558, 610, 646, 702, 748, 812, 864, 926, 982, 1170, 1218, 1272]
     .map((x, i) => {
       const col = night ? (i % 3 === 0 ? '#5ce1d6' : '#ffd97d') : '#ffffff';
@@ -234,7 +164,6 @@ export function harborRidge(night) {
     })
     .join('');
 
-  // Stars scattered delicately in night mode
   const stars = night
     ? [[120, 58, 2], [290, 42, 1.5], [460, 74, 1.8], [640, 38, 2.2], [790, 64, 1.6], [940, 48, 1.8], [1220, 62, 2], [1330, 82, 1.4]]
         .map(([sx, sy, sr], i) => `<circle class="tw" style="animation-delay:${-i * 0.55}s" cx="${sx}" cy="${sy}" r="${sr}" fill="#e6f9f7" opacity="0.7"/>`)
