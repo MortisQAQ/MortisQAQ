@@ -414,7 +414,7 @@
       0
     ]
   },
-  "updated": "2026-12-23T14:11:22.670Z",
+  "updated": "2026-12-23T23:20:32.112Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/csci3130-notes",
@@ -440,7 +440,7 @@
       "repo": "lefttosolve2/open-math-agents",
       "url": "https://github.com/lefttosolve2/open-math-agents",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-      "stars": 448,
+      "stars": 450,
       "language": "Lean",
       "commits": 2,
       "lastCommit": "2026-12-01T08:00:00Z",
