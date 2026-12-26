@@ -1,12 +1,12 @@
 {
   "followers": 0,
-  "publicRepos": 23,
+  "publicRepos": 25,
   "joined": "2026-10-11T08:54:40Z",
   "ownStars": 4,
   "ownForks": 0,
   "latest": {
-    "repo": "MortisQAQ/csci3130-notes",
-    "pushed": "2026-12-10T08:00:00Z"
+    "repo": "mrwogu/promptscript",
+    "pushed": "2026-12-26T08:00:00Z"
   },
   "repos": {
     "MortisQAQ/tripleuni-end-year-review": {
@@ -42,7 +42,7 @@
   },
   "contributions": {
     "start": "2025-12-21",
-    "total": 81,
+    "total": 89,
     "counts": [
       0,
       0,
@@ -413,11 +413,42 @@
       1,
       0,
       0,
-      3
+      5,
+      6
     ]
   },
-  "updated": "2026-12-25T18:53:21.061Z",
+  "updated": "2026-12-26T06:20:42.068Z",
   "recentWorks": [
+    {
+      "repo": "mrwogu/promptscript",
+      "url": "https://github.com/mrwogu/promptscript",
+      "description": "Prompt-as-Code for Enterprise AI. Standardize, audit, and deploy instructions across any AI coding assistant.",
+      "stars": 327,
+      "language": "TypeScript",
+      "commits": 1,
+      "lastCommit": "2026-12-26T08:00:00Z",
+      "created": "2026-01-19T13:15:50Z"
+    },
+    {
+      "repo": "hslee16/Archy",
+      "url": "https://github.com/hslee16/Archy",
+      "description": "Architectural sensor for Python codebases - keeps structure honest under AI-assisted development",
+      "stars": 13,
+      "language": "Python",
+      "commits": 1,
+      "lastCommit": "2026-12-26T08:00:00Z",
+      "created": "2026-05-09T18:53:31Z"
+    },
+    {
+      "repo": "Gabrielbprado/ordo",
+      "url": "https://github.com/Gabrielbprado/ordo",
+      "description": "Organização automática, auditável e reversível de arquivos no Linux — o LLM é um classificador restrito, nunca um agente com autoridade sobre o sistema de arquivos",
+      "stars": 0,
+      "language": "Python",
+      "commits": 1,
+      "lastCommit": "2026-12-26T08:00:00Z",
+      "created": "2026-08-30T00:32:40Z"
+    },
     {
       "repo": "MortisQAQ/csci3130-notes",
       "url": "https://github.com/MortisQAQ/csci3130-notes",
@@ -442,49 +473,19 @@
       "repo": "lefttosolve2/open-math-agents",
       "url": "https://github.com/lefttosolve2/open-math-agents",
       "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-      "stars": 456,
+      "stars": 460,
       "language": "Lean",
       "commits": 2,
       "lastCommit": "2026-12-01T08:00:00Z",
       "created": "2026-11-25T15:20:46Z"
-    },
-    {
-      "repo": "MortisQAQ/kourovka-20-52",
-      "url": "https://github.com/MortisQAQ/kourovka-20-52",
-      "description": "A computer-assisted proof for Kourovka Notebook 20.52, with an integer certificate and GAP audit",
-      "stars": 0,
-      "language": "TeX",
-      "commits": 2,
-      "lastCommit": "2026-11-28T08:00:00Z",
-      "created": "2026-11-28T08:10:56Z"
-    },
-    {
-      "repo": "MortisQAQ/degradation-radar",
-      "url": "https://github.com/MortisQAQ/degradation-radar",
-      "description": "Detect intelligence degradation in LLM subscriptions (Codex / Claude Code / Antigravity) by driving the real CLIs and observing their real upstream traffic.",
-      "stars": 0,
-      "language": "JavaScript",
-      "commits": 12,
-      "lastCommit": "2026-11-18T08:00:00Z",
-      "created": "2026-11-17T09:26:43Z"
-    },
-    {
-      "repo": "MortisQAQ/bilibili-cli",
-      "url": "https://github.com/MortisQAQ/bilibili-cli",
-      "description": "",
-      "stars": 1,
-      "language": "TypeScript",
-      "commits": 4,
-      "lastCommit": "2026-11-08T08:00:00Z",
-      "created": "2026-11-13T09:08:13Z"
     }
   ],
   "moreRepos": [
+    "MortisQAQ/kourovka-20-52",
+    "MortisQAQ/degradation-radar",
+    "MortisQAQ/bilibili-cli",
     "MortisQAQ/quorum-public-goods-osgt",
     "MortisQAQ/dsh-session-manager-repair",
-    "MortisQAQ/dsh-subagent-route-allowlist",
-    "MortisQAQ/dsh-session-row-delete",
-    "MortisQAQ/dsh-room",
-    "MortisQAQ/dsh-remote-room"
+    "MortisQAQ/dsh-subagent-route-allowlist"
   ]
 }
