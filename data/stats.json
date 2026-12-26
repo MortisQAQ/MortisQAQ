@@ -1,11 +1,11 @@
 {
   "followers": 0,
-  "publicRepos": 25,
+  "publicRepos": 26,
   "joined": "2026-10-11T08:54:40Z",
   "ownStars": 4,
   "ownForks": 0,
   "latest": {
-    "repo": "mrwogu/promptscript",
+    "repo": "MortisQAQ/bilibili-cli",
     "pushed": "2026-12-26T08:00:00Z"
   },
   "repos": {
@@ -42,7 +42,7 @@
   },
   "contributions": {
     "start": "2025-12-21",
-    "total": 89,
+    "total": 94,
     "counts": [
       0,
       0,
@@ -398,7 +398,7 @@
       1,
       0,
       1,
-      1,
+      2,
       0,
       0,
       0,
@@ -414,11 +414,31 @@
       0,
       0,
       5,
-      6
+      10
     ]
   },
-  "updated": "2026-12-26T06:20:42.068Z",
+  "updated": "2026-12-26T13:35:02.066Z",
   "recentWorks": [
+    {
+      "repo": "MortisQAQ/bilibili-cli",
+      "url": "https://github.com/MortisQAQ/bilibili-cli",
+      "description": "",
+      "stars": 1,
+      "language": "JavaScript",
+      "commits": 7,
+      "lastCommit": "2026-12-26T08:00:00Z",
+      "created": "2026-11-13T09:08:13Z"
+    },
+    {
+      "repo": "MortisQAQ/meshwing",
+      "url": "https://github.com/MortisQAQ/meshwing",
+      "description": "Headless MCP bridge for delegating coding tasks to local agents, following up, and reviewing tested patches.",
+      "stars": 0,
+      "language": "JavaScript",
+      "commits": 1,
+      "lastCommit": "2026-12-26T08:00:00Z",
+      "created": "2026-12-26T06:22:58Z"
+    },
     {
       "repo": "mrwogu/promptscript",
       "url": "https://github.com/mrwogu/promptscript",
@@ -458,34 +478,14 @@
       "commits": 1,
       "lastCommit": "2026-12-10T08:00:00Z",
       "created": "2026-12-09T17:51:47Z"
-    },
-    {
-      "repo": "MortisQAQ/stock-ai-compete",
-      "url": "https://github.com/MortisQAQ/stock-ai-compete",
-      "description": "openOutcry — A 股 LLM 交易 Agent 评测与训练场（交互原型 + 调研文档）",
-      "stars": 1,
-      "language": "HTML",
-      "commits": 31,
-      "lastCommit": "2026-12-07T08:00:00Z",
-      "created": "2026-11-11T12:37:07Z"
-    },
-    {
-      "repo": "lefttosolve2/open-math-agents",
-      "url": "https://github.com/lefttosolve2/open-math-agents",
-      "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-      "stars": 460,
-      "language": "Lean",
-      "commits": 2,
-      "lastCommit": "2026-12-01T08:00:00Z",
-      "created": "2026-11-25T15:20:46Z"
     }
   ],
   "moreRepos": [
+    "MortisQAQ/stock-ai-compete",
+    "lefttosolve2/open-math-agents",
     "MortisQAQ/kourovka-20-52",
     "MortisQAQ/degradation-radar",
-    "MortisQAQ/bilibili-cli",
     "MortisQAQ/quorum-public-goods-osgt",
-    "MortisQAQ/dsh-session-manager-repair",
-    "MortisQAQ/dsh-subagent-route-allowlist"
+    "MortisQAQ/dsh-session-manager-repair"
   ]
 }
