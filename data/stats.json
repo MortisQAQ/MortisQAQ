@@ -417,7 +417,7 @@
       10
     ]
   },
-  "updated": "2026-12-26T13:35:02.066Z",
+  "updated": "2026-12-26T22:11:29.414Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/bilibili-cli",
@@ -463,7 +463,7 @@
       "repo": "Gabrielbprado/ordo",
       "url": "https://github.com/Gabrielbprado/ordo",
       "description": "Organização automática, auditável e reversível de arquivos no Linux — o LLM é um classificador restrito, nunca um agente com autoridade sobre o sistema de arquivos",
-      "stars": 0,
+      "stars": 2,
       "language": "Python",
       "commits": 1,
       "lastCommit": "2026-12-26T08:00:00Z",
