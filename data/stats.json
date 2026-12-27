@@ -411,7 +411,7 @@
       0
     ]
   },
-  "updated": "2026-12-27T06:09:45.190Z",
+  "updated": "2026-12-27T22:32:19.880Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/bilibili-cli",
@@ -437,7 +437,7 @@
       "repo": "mrwogu/promptscript",
       "url": "https://github.com/mrwogu/promptscript",
       "description": "Prompt-as-Code for Enterprise AI. Standardize, audit, and deploy instructions across any AI coding assistant.",
-      "stars": 327,
+      "stars": 328,
       "language": "TypeScript",
       "commits": 1,
       "lastCommit": "2026-12-26T08:00:00Z",
