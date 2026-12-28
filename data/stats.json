@@ -1,12 +1,12 @@
 {
   "followers": 0,
-  "publicRepos": 26,
+  "publicRepos": 27,
   "joined": "2026-10-11T08:54:40Z",
   "ownStars": 4,
   "ownForks": 0,
   "latest": {
-    "repo": "MortisQAQ/bilibili-cli",
-    "pushed": "2026-12-26T08:00:00Z"
+    "repo": "MortisQAQ/stormwire",
+    "pushed": "2026-12-28T08:00:00Z"
   },
   "repos": {
     "MortisQAQ/tripleuni-end-year-review": {
@@ -42,7 +42,7 @@
   },
   "contributions": {
     "start": "2025-12-28",
-    "total": 94,
+    "total": 103,
     "counts": [
       0,
       0,
@@ -408,11 +408,22 @@
       0,
       5,
       10,
-      0
+      0,
+      9
     ]
   },
-  "updated": "2026-12-27T22:32:19.880Z",
+  "updated": "2026-12-28T07:05:59.763Z",
   "recentWorks": [
+    {
+      "repo": "MortisQAQ/stormwire",
+      "url": "https://github.com/MortisQAQ/stormwire",
+      "description": "Stormwire · 风暴电台 | An open-source English typing battle royale for browsers, with solo play, friend rooms and moddable rules. Svelte 5 + Three.js + TypeScript.",
+      "stars": 0,
+      "language": "TypeScript",
+      "commits": 8,
+      "lastCommit": "2026-12-28T08:00:00Z",
+      "created": "2026-12-28T03:31:49Z"
+    },
     {
       "repo": "MortisQAQ/bilibili-cli",
       "url": "https://github.com/MortisQAQ/bilibili-cli",
@@ -462,24 +473,14 @@
       "commits": 1,
       "lastCommit": "2026-12-26T08:00:00Z",
       "created": "2026-08-30T00:32:40Z"
-    },
-    {
-      "repo": "MortisQAQ/csci3130-notes",
-      "url": "https://github.com/MortisQAQ/csci3130-notes",
-      "description": "CUHK CSCI3130 Formal Languages & Automata Theory — 课程笔记与期末复习（静态离线 HTML / 交互教材）",
-      "stars": 0,
-      "language": "HTML",
-      "commits": 1,
-      "lastCommit": "2026-12-10T08:00:00Z",
-      "created": "2026-12-09T17:51:47Z"
     }
   ],
   "moreRepos": [
+    "MortisQAQ/csci3130-notes",
     "MortisQAQ/stock-ai-compete",
     "lefttosolve2/open-math-agents",
     "MortisQAQ/kourovka-20-52",
     "MortisQAQ/degradation-radar",
-    "MortisQAQ/quorum-public-goods-osgt",
-    "MortisQAQ/dsh-session-manager-repair"
+    "MortisQAQ/quorum-public-goods-osgt"
   ]
 }
