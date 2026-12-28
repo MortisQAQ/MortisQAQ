@@ -42,7 +42,7 @@
   },
   "contributions": {
     "start": "2025-12-28",
-    "total": 103,
+    "total": 104,
     "counts": [
       0,
       0,
@@ -409,18 +409,18 @@
       5,
       10,
       0,
-      9
+      10
     ]
   },
-  "updated": "2026-12-28T07:05:59.763Z",
+  "updated": "2026-12-28T22:49:15.935Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/stormwire",
       "url": "https://github.com/MortisQAQ/stormwire",
-      "description": "Stormwire · 风暴电台 | An open-source English typing battle royale for browsers, with solo play, friend rooms and moddable rules. Svelte 5 + Three.js + TypeScript.",
+      "description": "Stormwire · 沉井八号 | Open-source English typing battle royale in a flooded deep-sea station. Solo, friend rooms and moddable rules. Svelte 5, Three.js, Blender and TypeScript.",
       "stars": 0,
       "language": "TypeScript",
-      "commits": 8,
+      "commits": 9,
       "lastCommit": "2026-12-28T08:00:00Z",
       "created": "2026-12-28T03:31:49Z"
     },
@@ -448,7 +448,7 @@
       "repo": "mrwogu/promptscript",
       "url": "https://github.com/mrwogu/promptscript",
       "description": "Prompt-as-Code for Enterprise AI. Standardize, audit, and deploy instructions across any AI coding assistant.",
-      "stars": 328,
+      "stars": 327,
       "language": "TypeScript",
       "commits": 1,
       "lastCommit": "2026-12-26T08:00:00Z",
