@@ -6,7 +6,7 @@
   "ownForks": 0,
   "latest": {
     "repo": "MortisQAQ/stormwire",
-    "pushed": "2026-12-28T08:00:00Z"
+    "pushed": "2026-12-29T08:00:00Z"
   },
   "repos": {
     "MortisQAQ/tripleuni-end-year-review": {
@@ -42,7 +42,7 @@
   },
   "contributions": {
     "start": "2025-12-28",
-    "total": 104,
+    "total": 106,
     "counts": [
       0,
       0,
@@ -410,10 +410,10 @@
       10,
       0,
       10,
-      0
+      2
     ]
   },
-  "updated": "2026-12-29T07:29:52.449Z",
+  "updated": "2026-12-29T20:14:51.113Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/stormwire",
@@ -421,8 +421,8 @@
       "description": "Stormwire · 沉井八号 | Open-source English typing battle royale in a flooded deep-sea station. Solo, friend rooms and moddable rules. Svelte 5, Three.js, Blender and TypeScript.",
       "stars": 0,
       "language": "TypeScript",
-      "commits": 9,
-      "lastCommit": "2026-12-28T08:00:00Z",
+      "commits": 11,
+      "lastCommit": "2026-12-29T08:00:00Z",
       "created": "2026-12-28T03:31:49Z"
     },
     {
