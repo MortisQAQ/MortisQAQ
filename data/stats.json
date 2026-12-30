@@ -414,7 +414,7 @@
       4
     ]
   },
-  "updated": "2026-12-30T06:55:43.019Z",
+  "updated": "2026-12-30T19:46:59.979Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/stormwire",
@@ -469,7 +469,7 @@
     {
       "repo": "Gabrielbprado/ordo",
       "url": "https://github.com/Gabrielbprado/ordo",
-      "description": "Organização automática, auditável e reversível de arquivos no Linux — o LLM é um classificador restrito, nunca um agente com autoridade sobre o sistema de arquivos",
+      "description": "Automatic, auditable, and reversible file organization on Linux — the LLM is a restricted classifier, never an agent with authority over the filesystem.",
       "stars": 2,
       "language": "Python",
       "commits": 1,
