@@ -1,12 +1,12 @@
 {
   "followers": 0,
-  "publicRepos": 28,
+  "publicRepos": 29,
   "joined": "2026-10-11T08:54:40Z",
   "ownStars": 4,
   "ownForks": 0,
   "latest": {
     "repo": "MortisQAQ/ClaudeFool-Live2D",
-    "pushed": "2027-01-01T08:00:00Z"
+    "pushed": "2027-01-02T08:00:00Z"
   },
   "repos": {
     "MortisQAQ/tripleuni-end-year-review": {
@@ -42,7 +42,7 @@
   },
   "contributions": {
     "start": "2025-12-28",
-    "total": 113,
+    "total": 117,
     "counts": [
       0,
       0,
@@ -413,10 +413,11 @@
       2,
       4,
       0,
-      3
+      3,
+      4
     ]
   },
-  "updated": "2027-01-01T20:11:46.772Z",
+  "updated": "2027-01-02T06:52:40.834Z",
   "recentWorks": [
     {
       "repo": "MortisQAQ/ClaudeFool-Live2D",
@@ -424,9 +425,19 @@
       "description": "克劳德大小姐 · ClaudeFool fan-made Live2D model, layered artwork and reproducible rig build",
       "stars": 0,
       "language": "Python",
-      "commits": 2,
-      "lastCommit": "2027-01-01T08:00:00Z",
+      "commits": 4,
+      "lastCommit": "2027-01-02T08:00:00Z",
       "created": "2027-01-01T10:41:17Z"
+    },
+    {
+      "repo": "MortisQAQ/Live2D-Lab-Solo",
+      "url": "https://github.com/MortisQAQ/Live2D-Lab-Solo",
+      "description": "Live2D Lab 单人展示台 · Claude ACT3",
+      "stars": 0,
+      "language": "JavaScript",
+      "commits": 1,
+      "lastCommit": "2027-01-02T08:00:00Z",
+      "created": "2027-01-02T02:46:06Z"
     },
     {
       "repo": "MortisQAQ/stormwire",
@@ -467,24 +478,14 @@
       "commits": 1,
       "lastCommit": "2026-12-26T08:00:00Z",
       "created": "2026-01-19T13:15:50Z"
-    },
-    {
-      "repo": "hslee16/Archy",
-      "url": "https://github.com/hslee16/Archy",
-      "description": "Architectural sensor for Python codebases - keeps structure honest under AI-assisted development",
-      "stars": 13,
-      "language": "Python",
-      "commits": 1,
-      "lastCommit": "2026-12-26T08:00:00Z",
-      "created": "2026-05-09T18:53:31Z"
     }
   ],
   "moreRepos": [
+    "hslee16/Archy",
     "Gabrielbprado/ordo",
     "MortisQAQ/csci3130-notes",
     "MortisQAQ/stock-ai-compete",
     "lefttosolve2/open-math-agents",
-    "MortisQAQ/kourovka-20-52",
-    "MortisQAQ/degradation-radar"
+    "MortisQAQ/kourovka-20-52"
   ]
 }
